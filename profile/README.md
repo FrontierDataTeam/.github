@@ -1,3 +1,3 @@
 # README
 
-Ini adalah repository khusus untuk **eksplorasi** tim data Frontier Research
+Ini adalah repository khusus untuk keperluan kerja tim data Frontier Research
